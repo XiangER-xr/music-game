@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>音乐打扫小能手</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Comic Sans MS', 'Microsoft YaHei', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .container {
+            text-align: center;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            max-width: 500px;
+            width: 90%;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+        }
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
+        .level-list {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .level-btn {
+            display: block;
+            padding: 20px 30px;
+            font-size: 1.3em;
+            color: white;
+            text-decoration: none;
+            border-radius: 12px;
+            transition: transform 0.2s, box-shadow 0.2s;
+            font-weight: bold;
+        }
+        .level-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+        .level-1 {
+            background: linear-gradient(135deg, #11998e 0%, #38ef7d 100%);
+        }
+        .level-2 {
+            background: linear-gradient(135deg, #fc4a1a 0%, #f7b733 100%);
+        }
+        .level-3 {
+            background: linear-gradient(135deg, #ee0979 0%, #ff6a00 100%);
+        }
+        .footer {
+            margin-top: 30px;
+            color: #888;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎵 音乐打扫小能手</h1>
+        <p class="subtitle">选择关卡开始游戏</p>
+        <div class="level-list">
+            <a href="第1关.html" class="level-btn level-1">🎺 第1关 - 降E调</a>
+            <a href="第2关.html" class="level-btn level-2">🎷 第2关</a>
+            <a href="第3关.html" class="level-btn level-3">🎸 第3关</a>
+        </div>
+        <p class="footer">请使用麦克风进行游戏</p>
+    </div>
+</body>
+</html>
